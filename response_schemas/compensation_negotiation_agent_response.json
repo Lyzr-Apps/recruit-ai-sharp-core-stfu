@@ -1,0 +1,56 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699fec0ea0304b41c4a9b1ac",
+  "description": "Generates compensation proposals within defined budget constraints, considering candidate expectations, market benchmarks, and internal pay equity.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "compensation_proposal": {
+      "base_salary": "number",
+      "bonus_percentage": "number",
+      "equity_value": "string",
+      "signing_bonus": "number",
+      "benefits_summary": "string",
+      "total_compensation": "number"
+    },
+    "market_comparison": {
+      "percentile_25": "number",
+      "percentile_50": "number",
+      "percentile_75": "number",
+      "offer_percentile": "string",
+      "market_data_source": "string"
+    },
+    "negotiation_points": [
+      "string"
+    ],
+    "flexibility_areas": [
+      "string"
+    ],
+    "recommendation_summary": "string"
+  },
+  "example_response": {
+    "compensation_proposal": {
+      "base_salary": 0,
+      "bonus_percentage": 0,
+      "equity_value": "sample string",
+      "signing_bonus": 0,
+      "benefits_summary": "sample string",
+      "total_compensation": 0
+    },
+    "market_comparison": {
+      "percentile_25": 0,
+      "percentile_50": 0,
+      "percentile_75": 0,
+      "offer_percentile": "sample string",
+      "market_data_source": "sample string"
+    },
+    "negotiation_points": [
+      "sample string"
+    ],
+    "flexibility_areas": [
+      "sample string"
+    ],
+    "recommendation_summary": "sample string"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "699fec82510416af3e2a7c33",
+  "description": "Analyzes interview transcripts/notes and generates structured evaluation reports covering technical competency, cultural fit, communication skills, and overall recommendation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "evaluation_dimensions": [
+      {
+        "dimension": "string",
+        "score": "number",
+        "evidence": "string",
+        "notes": "string"
+      }
+    ],
+    "overall_score": "number",
+    "recommendation": "string",
+    "green_flags": [
+      "string"
+    ],
+    "red_flags": [
+      "string"
+    ],
+    "follow_up_questions": [
+      "string"
+    ],
+    "analysis_summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "evaluation_dimensions": [
+      {
+        "dimension": "sample string",
+        "score": 0,
+        "evidence": "sample string",
+        "notes": "sample string"
+      }
+    ],
+    "overall_score": 0,
+    "recommendation": "sample string",
+    "green_flags": [
+      "sample string"
+    ],
+    "red_flags": [
+      "sample string"
+    ],
+    "follow_up_questions": [
+      "sample string"
+    ],
+    "analysis_summary": "sample string"
+  }
+}

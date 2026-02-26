@@ -1,0 +1,39 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699fec0ea0304b41c4a9b1ac",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "compensation_proposal": {
+        "type": "object",
+        "properties": {
+          "base_salary": { "type": "number" },
+          "bonus_percentage": { "type": "number" },
+          "equity_value": { "type": "string" },
+          "signing_bonus": { "type": "number" },
+          "benefits_summary": { "type": "string" },
+          "total_compensation": { "type": "number" }
+        },
+        "required": ["base_salary", "bonus_percentage", "equity_value", "signing_bonus", "benefits_summary", "total_compensation"]
+      },
+      "market_comparison": {
+        "type": "object",
+        "properties": {
+          "percentile_25": { "type": "number" },
+          "percentile_50": { "type": "number" },
+          "percentile_75": { "type": "number" },
+          "offer_percentile": { "type": "string" },
+          "market_data_source": { "type": "string" }
+        },
+        "required": ["percentile_25", "percentile_50", "percentile_75", "offer_percentile", "market_data_source"]
+      },
+      "negotiation_points": { "type": "array", "items": { "type": "string" } },
+      "flexibility_areas": { "type": "array", "items": { "type": "string" } },
+      "recommendation_summary": { "type": "string" }
+    },
+    "required": ["compensation_proposal", "market_comparison", "negotiation_points", "flexibility_areas", "recommendation_summary"]
+  }
+}

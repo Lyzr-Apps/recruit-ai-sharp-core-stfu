@@ -1,0 +1,44 @@
+{
+  "agent_name": "Offer Letter Agent",
+  "agent_id": "699fec437bf6b85220238380",
+  "description": "Drafts personalized offer letters based on finalized compensation details and role information, then sends the offer to the candidate via email.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "offer_letter": {
+      "candidate_name": "string",
+      "position_title": "string",
+      "department": "string",
+      "start_date": "string",
+      "compensation_summary": "string",
+      "letter_body": "string",
+      "acceptance_deadline": "string"
+    },
+    "email_status": {
+      "sent_to": "string",
+      "cc": "string",
+      "sent_at": "string",
+      "status": "string"
+    },
+    "delivery_summary": "string"
+  },
+  "example_response": {
+    "offer_letter": {
+      "candidate_name": "sample string",
+      "position_title": "sample string",
+      "department": "sample string",
+      "start_date": "sample string",
+      "compensation_summary": "sample string",
+      "letter_body": "sample string",
+      "acceptance_deadline": "sample string"
+    },
+    "email_status": {
+      "sent_to": "sample string",
+      "cc": "sample string",
+      "sent_at": "sample string",
+      "status": "sample string"
+    },
+    "delivery_summary": "sample string"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "agent_name": "Offer Letter Agent",
+  "agent_id": "699fec437bf6b85220238380",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "offer_letter": {
+        "type": "object",
+        "properties": {
+          "candidate_name": { "type": "string" },
+          "position_title": { "type": "string" },
+          "department": { "type": "string" },
+          "start_date": { "type": "string" },
+          "compensation_summary": { "type": "string" },
+          "letter_body": { "type": "string" },
+          "acceptance_deadline": { "type": "string" }
+        },
+        "required": ["candidate_name", "position_title", "department", "start_date", "compensation_summary", "letter_body", "acceptance_deadline"]
+      },
+      "email_status": {
+        "type": "object",
+        "properties": {
+          "sent_to": { "type": "string" },
+          "cc": { "type": "string" },
+          "sent_at": { "type": "string" },
+          "status": { "type": "string" }
+        },
+        "required": ["sent_to", "cc", "sent_at", "status"]
+      },
+      "delivery_summary": { "type": "string" }
+    },
+    "required": ["offer_letter", "email_status", "delivery_summary"]
+  }
+}

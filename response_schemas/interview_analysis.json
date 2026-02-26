@@ -1,0 +1,33 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "699fec82510416af3e2a7c33",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "candidate_name": { "type": "string" },
+      "evaluation_dimensions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "dimension": { "type": "string" },
+            "score": { "type": "number" },
+            "evidence": { "type": "string" },
+            "notes": { "type": "string" }
+          },
+          "required": ["dimension", "score", "evidence", "notes"]
+        }
+      },
+      "overall_score": { "type": "number" },
+      "recommendation": { "type": "string" },
+      "green_flags": { "type": "array", "items": { "type": "string" } },
+      "red_flags": { "type": "array", "items": { "type": "string" } },
+      "follow_up_questions": { "type": "array", "items": { "type": "string" } },
+      "analysis_summary": { "type": "string" }
+    },
+    "required": ["candidate_name", "evaluation_dimensions", "overall_score", "recommendation", "green_flags", "red_flags", "follow_up_questions", "analysis_summary"]
+  }
+}

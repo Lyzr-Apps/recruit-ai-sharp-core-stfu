@@ -1,0 +1,31 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "699fec4310134bfe58ea5ff5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "scheduled_interviews": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "candidate_name": { "type": "string" },
+            "interview_date": { "type": "string" },
+            "interview_time": { "type": "string" },
+            "duration": { "type": "string" },
+            "interviewers": { "type": "array", "items": { "type": "string" } },
+            "meeting_link": { "type": "string" },
+            "status": { "type": "string" },
+            "confirmation_sent": { "type": "boolean" }
+          },
+          "required": ["candidate_name", "interview_date", "interview_time", "duration", "interviewers", "meeting_link", "status", "confirmation_sent"]
+        }
+      },
+      "scheduling_summary": { "type": "string" }
+    },
+    "required": ["scheduled_interviews", "scheduling_summary"]
+  }
+}

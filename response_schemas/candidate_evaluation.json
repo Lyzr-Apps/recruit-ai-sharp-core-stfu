@@ -1,0 +1,42 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "699fec82510416af3e2a7c31",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "assessment_questions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "question_number": { "type": "number" },
+            "question": { "type": "string" },
+            "category": { "type": "string" },
+            "expected_competency": { "type": "string" }
+          },
+          "required": ["question_number", "question", "category", "expected_competency"]
+        }
+      },
+      "candidate_evaluations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "suitability_score": { "type": "number" },
+            "strengths": { "type": "array", "items": { "type": "string" } },
+            "weaknesses": { "type": "array", "items": { "type": "string" } },
+            "recommendation": { "type": "string" },
+            "evaluation_notes": { "type": "string" }
+          },
+          "required": ["name", "suitability_score", "strengths", "weaknesses", "recommendation", "evaluation_notes"]
+        }
+      },
+      "evaluation_summary": { "type": "string" }
+    },
+    "required": ["assessment_questions", "candidate_evaluations", "evaluation_summary"]
+  }
+}
